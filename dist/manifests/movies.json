@@ -2,7 +2,7 @@
   "manifestId": "movies-manifest",
   "category": "movies",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T20:09:08.735Z",
+  "lastUpdated": "2026-12-18T00:01:40.369Z",
   "items": [
     {
       "id": "item-sample-movies",
@@ -10,7 +10,7 @@
       "title": "Sample MOVIES Page",
       "domain": "movies",
       "type": "movies",
-      "lastModified": "2026-12-17T20:09:08.735Z",
+      "lastModified": "2026-12-18T00:01:40.369Z",
       "checksum": "34a274f3b5b71d0b5d218b85da6d33bd622e75de61342941885bbd8eabcc8fb5"
     }
   ]
